@@ -2,7 +2,7 @@
 
 # Olá, eu sou Giovanni Caputo
 
-### 💻 Desenvolvedor de Software | Full Stack com TypeScript
+### 💻 Desenvolvimento de Software | TypeScript, React e Next.js
 
 🎓 Ciência da Computação • UNESP  
 📍 São José do Rio Preto • Brasil
@@ -15,13 +15,21 @@ Construindo aplicações para resolver problemas reais.
 
 ## 👨🏻‍💻 Sobre mim
 
-Estudante de **Ciência da Computação na UNESP**, concluindo o terceiro ano e buscando minha **primeira oportunidade de estágio em desenvolvimento de software**.
-
-Aprendo construindo aplicações para problemas reais. Faço trabalhos freelance com sites e presença digital e tenho interesse em desenvolvimento de software em geral, com foco em aplicações full stack com **TypeScript, React e Next.js**.
+Estudo **Ciência da Computação na UNESP** e busco um **estágio em desenvolvimento de software**. Desenvolvo sites como freelancer e aplicações próprias, da interface ao armazenamento de dados. Meu foco é **TypeScript, React e Next.js**, com prática em **SQL, Git e testes automatizados**.
 
 ---
 
 ## 🚀 Projetos em destaque
+
+### 📚 Caputz Comics
+
+Aplicativo offline para Windows e Android que organiza e lê quadrinhos e mangás dos próprios usuários. Importa PDF, CBZ e CBR, salva o progresso de leitura e permite organizar a biblioteca em coleções. No Android, a importação referencia os arquivos originais sem precisar duplicá-los.
+
+**Tecnologias:** React · TypeScript · Tauri · Rust · SQLite
+
+Em desenvolvimento · Código privado
+
+---
 
 ### 🎭 Fernando Ferreira Produções
 
@@ -40,18 +48,6 @@ Site institucional publicado para uma oficina de Matão–SP, com apresentação
 **Tecnologias:** TypeScript · React · Next.js · CSS
 
 [Acessar o site](https://caputofunilaria.com.br) · Código privado
-
----
-
-### 📸 Caputo Fotos
-
-Aplicativo local para Windows que organiza fotos de reparos por placa, ordem de serviço e etapa. Preserva os originais, detecta duplicatas e permite buscar serviços no acervo.
-
-O próximo foco é evoluir a interface e os fluxos de uso, validar o aplicativo na oficina e preparar uma distribuição simples para uso pela família.
-
-**Tecnologias:** Python · Tkinter · Pillow · SQLite
-
-Em preparação para uso na oficina · Código privado
 
 ---
 
@@ -77,6 +73,7 @@ Base responsiva para sites de pequenos negócios, com conteúdo e identidade con
 
 ## 📂 Outros projetos
 
+- **Caputo Fotos:** aplicativo local para Windows que organiza fotos de reparos por placa, ordem de serviço e etapa. Python, Tkinter, Pillow e SQLite. Código privado.
 - **Comics Continuum:** plataforma de ordens de leitura de quadrinhos com catálogo, autenticação e progresso do leitor. Next.js, TypeScript, PostgreSQL e Supabase. Desenvolvimento pausado.
 - **Caputo System:** protótipo de gestão de oficina com clientes, veículos, reparos, mídia e acompanhamento do cliente. TypeScript, React, Cloudflare D1/R2 e Drizzle. Projeto pausado após reavaliação dos fluxos de atendimento.
 - **Blog Caputz:** implementação do blog pessoal concluída; sem novas publicações no momento. Domínio próprio e publicação futura ficam para outra etapa. HTML, CSS e JavaScript.
@@ -88,7 +85,7 @@ Base responsiva para sites de pequenos negócios, com conteúdo e identidade con
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,react,nextjs,html,css,postgres,supabase,mysql,git,github,vite,vscode&theme=dark" alt="Tecnologias e ferramentas: Java, Python, C, C++, JavaScript, TypeScript, React, Next.js, HTML, CSS, PostgreSQL, Supabase, MySQL, Git, GitHub, Vite e VS Code" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,react,nextjs,html,css,postgres,supabase,sqlite,git,github,vite,vscode&theme=dark" alt="Tecnologias e ferramentas: Java, Python, C, C++, JavaScript, TypeScript, React, Next.js, HTML, CSS, PostgreSQL, Supabase, SQLite, Git, GitHub, Vite e VS Code" />
 
 </div>
 
@@ -98,15 +95,6 @@ Base responsiva para sites de pequenos negócios, com conteúdo e identidade con
 - **Ferramentas e qualidade:** Git, GitHub, ESLint, Vitest e testes automatizados.
 
 [Exercícios e estudos — Computer Science Labs](https://github.com/Giovanni-Caputo/Computer-Science-Labs)
-
----
-
-## 📈 Próximos passos
-
-- Buscar estágio em desenvolvimento de software.
-- Evoluir o Caputo Fotos a partir do uso real na oficina.
-- Continuar os estudos de Java e Spring Boot e construir um primeiro projeto com esse framework.
-- Preparar demonstrações visuais dos projetos com dados fictícios e conteúdo autorizado.
 
 ---
 
