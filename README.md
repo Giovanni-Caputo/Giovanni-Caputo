@@ -7,7 +7,6 @@
 🎓 Ciência da Computação • UNESP  
 📍 São José do Rio Preto • Brasil
 
-Construindo aplicações para resolver problemas reais.
 
 </div>
 
@@ -19,27 +18,15 @@ Estudo **Ciência da Computação na UNESP** e busco um **estágio em desenvolvi
 
 ---
 
-## 🚀 Projetos em destaque
-
-### 📚 Caputz Comics
-
-Aplicativo offline para Windows e Android que organiza e lê quadrinhos e mangás dos próprios usuários. Importa PDF, CBZ e CBR, salva o progresso de leitura e permite organizar a biblioteca em coleções. No Android, a importação referencia os arquivos originais sem precisar duplicá-los.
-
-**Tecnologias:** React · TypeScript · Tauri · Rust · SQLite
-
-Em desenvolvimento · Código privado
-
----
+## Projetos em destaque
 
 ### 🎭 Fernando Ferreira Produções
 
-Site institucional e portfólio de atrações artísticas, desenvolvido como **trabalho freelance remunerado e já publicado**. Reúne páginas de atrações, galerias de imagens e vídeos, canais de contato e recursos de SEO.
+Site institucional e portfólio de atrações artísticas, desenvolvido como **trabalho freelance publicado**. Reúne páginas de atrações, galerias de imagens e vídeos, canais de contato e recursos de SEO.
 
 **Tecnologias:** TypeScript · React · Next.js
 
 [Acessar o site](https://fferreiraproducoes.com.br) · Código privado
-
----
 
 ### 🚘 Caputo Funilaria e Pintura
 
@@ -49,18 +36,6 @@ Site institucional publicado para uma oficina de Matão–SP, com apresentação
 
 [Acessar o site](https://caputofunilaria.com.br) · Código privado
 
----
-
-### 🎮 Tower Ascension
-
-RPG 2D acadêmico concluído, com combate por turnos, exploração, inventário, progressão e salvamento. Desenvolvido para aplicar programação orientada a objetos e modelagem de software.
-
-**Tecnologias:** Java · JavaFX · FXML · Maven
-
-[Código, gameplay e documentação](https://github.com/Giovanni-Caputo/TowerAscension)
-
----
-
 ### 🌐 Template de site institucional
 
 Base responsiva para sites de pequenos negócios, com conteúdo e identidade configuráveis e seções opcionais.
@@ -69,32 +44,27 @@ Base responsiva para sites de pequenos negócios, com conteúdo e identidade con
 
 [Ver repositório e condições de uso](https://github.com/Giovanni-Caputo/site-template)
 
----
+## Em desenvolvimento
 
-## 📂 Outros projetos
+### 📚 Caputz Comics
 
-- **Caputo Fotos:** aplicativo local para Windows que organiza fotos de reparos por placa, ordem de serviço e etapa. Python, Tkinter, Pillow e SQLite. Código privado.
-- **Comics Continuum:** plataforma de ordens de leitura de quadrinhos com catálogo, autenticação e progresso do leitor. Next.js, TypeScript, PostgreSQL e Supabase. Desenvolvimento pausado.
-- **Caputo System:** protótipo de gestão de oficina com clientes, veículos, reparos, mídia e acompanhamento do cliente. TypeScript, React, Cloudflare D1/R2 e Drizzle. Projeto pausado após reavaliação dos fluxos de atendimento.
-- **Blog Caputz:** implementação do blog pessoal concluída; sem novas publicações no momento. Domínio próprio e publicação futura ficam para outra etapa. HTML, CSS e JavaScript.
-- **Python Game:** protótipo jogável de survival/arcade com ondas, inimigos e projéteis. [Ver código](https://github.com/Giovanni-Caputo/Python-Game).
+Aplicativo offline para Windows e Android que organiza e lê quadrinhos e mangás dos próprios usuários. Importa PDF, CBZ e CBR, salva o progresso de leitura e permite organizar a biblioteca em coleções. No Android, a importação referencia os arquivos originais sem precisar duplicá-los.
 
----
+**Tecnologias:** React · TypeScript · Tauri · Rust · SQLite
 
-## 🛠️ Tecnologias e formação
+Em desenvolvimento · Código privado
 
-<div align="center">
+## Projetos acadêmicos
 
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,react,nextjs,html,css,postgres,supabase,sqlite,git,github,vite,vscode&theme=dark" alt="Tecnologias e ferramentas: Java, Python, C, C++, JavaScript, TypeScript, React, Next.js, HTML, CSS, PostgreSQL, Supabase, SQLite, Git, GitHub, Vite e VS Code" />
+- [Tower Ascension](https://github.com/Giovanni-Caputo/TowerAscension): RPG 2D concluído em Java, JavaFX e Maven, com combate por turnos, inventário e salvamento.
+- [Computer Science Labs](https://github.com/Giovanni-Caputo/Computer-Science-Labs): exercícios e projetos de Ciência da Computação.
 
-</div>
+## Tecnologias
 
 - **Web:** TypeScript, JavaScript, React, Next.js, HTML, CSS e Tailwind CSS.
-- **Dados e backend:** PostgreSQL, Supabase, SQLite, Cloudflare D1/R2, Drizzle, APIs e autenticação.
-- **Base acadêmica:** Java, Python, C, C++, algoritmos, estruturas de dados e programação orientada a objetos.
+- **Dados e backend:** SQL, PostgreSQL, SQLite, Supabase e APIs REST.
 - **Ferramentas e qualidade:** Git, GitHub, ESLint, Vitest e testes automatizados.
-
-[Exercícios e estudos — Computer Science Labs](https://github.com/Giovanni-Caputo/Computer-Science-Labs)
+- **Outras linguagens:** Java, Python, C, C++ e Rust.
 
 ---
 
